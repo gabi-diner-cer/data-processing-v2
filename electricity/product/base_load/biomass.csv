@@ -1,0 +1,121 @@
+parameter,context,sub_context,target,unit,region,year,value
+market_share_total,,,,%,AB,2000,0.011
+market_share_total,,,,%,BC,2000,0.0
+market_share_total,,,,%,MB,2000,0.0
+market_share_total,,,,%,NB,2000,0.0
+market_share_total,,,,%,NL,2000,0.0
+market_share_total,,,,%,NS,2000,0.0
+market_share_total,,,,%,ON,2000,0.003
+market_share_total,,,,%,PE,2000,0.0
+market_share_total,,,,%,QC,2000,0.003
+market_share_total,,,,%,SK,2000,0.0
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2000,14.24
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2005,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2010,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2015,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2020,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2025,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2030,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2035,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2040,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2045,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2050,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2000,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2005,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2010,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2015,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2020,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2025,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2030,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2035,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2040,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2045,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2050,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2000,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2005,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2010,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2015,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2020,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2025,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2030,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2035,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2040,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2045,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2050,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2000,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2005,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2010,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2015,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2020,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2025,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2030,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2035,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2040,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2045,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2050,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2000,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2005,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2010,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2015,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2020,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2025,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2030,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2035,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2040,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2045,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2050,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2000,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2005,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2010,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2015,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2020,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2025,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2030,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2035,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2040,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2045,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2050,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2000,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2005,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2010,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2015,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2020,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2025,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2030,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2035,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2040,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2045,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2050,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2000,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2005,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2010,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2015,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2020,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2025,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2030,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2035,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2040,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2045,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2050,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2000,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2005,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2010,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2015,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2020,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2025,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2030,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2035,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2040,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2045,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2050,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2000,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2005,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2010,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2015,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2020,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2025,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2030,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2035,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2040,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2045,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2050,14.243256

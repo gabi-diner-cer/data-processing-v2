@@ -1,0 +1,221 @@
+parameter,context,sub_context,target,unit,region,year,value
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,AB,2000,8.94
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,AB,2005,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,AB,2010,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,AB,2015,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,AB,2020,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,AB,2025,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,AB,2030,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,AB,2035,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,AB,2040,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,AB,2045,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,AB,2050,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,BC,2000,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,BC,2005,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,BC,2010,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,BC,2015,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,BC,2020,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,BC,2025,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,BC,2030,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,BC,2035,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,BC,2040,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,BC,2045,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,BC,2050,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,MB,2000,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,MB,2005,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,MB,2010,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,MB,2015,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,MB,2020,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,MB,2025,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,MB,2030,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,MB,2035,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,MB,2040,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,MB,2045,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,MB,2050,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NB,2000,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NB,2005,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NB,2010,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NB,2015,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NB,2020,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NB,2025,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NB,2030,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NB,2035,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NB,2040,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NB,2045,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NB,2050,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NL,2000,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NL,2005,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NL,2010,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NL,2015,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NL,2020,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NL,2025,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NL,2030,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NL,2035,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NL,2040,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NL,2045,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NL,2050,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NS,2000,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NS,2005,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NS,2010,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NS,2015,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NS,2020,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NS,2025,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NS,2030,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NS,2035,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NS,2040,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NS,2045,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,NS,2050,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,ON,2000,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,ON,2005,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,ON,2010,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,ON,2015,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,ON,2020,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,ON,2025,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,ON,2030,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,ON,2035,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,ON,2040,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,ON,2045,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,ON,2050,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,PE,2000,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,PE,2005,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,PE,2010,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,PE,2015,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,PE,2020,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,PE,2025,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,PE,2030,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,PE,2035,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,PE,2040,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,PE,2045,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,PE,2050,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,QC,2000,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,QC,2005,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,QC,2010,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,QC,2015,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,QC,2020,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,QC,2025,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,QC,2030,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,QC,2035,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,QC,2040,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,QC,2045,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,QC,2050,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,SK,2000,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,SK,2005,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,SK,2010,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,SK,2015,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,SK,2020,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,SK,2025,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,SK,2030,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,SK,2035,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,SK,2040,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,SK,2045,8.935719194
+service_request,,,CIMS.Generic Fuels.Natural Gas,GJ,SK,2050,8.935719194
+service_request,,,.ccs.ccs_natural_gas,tCO2,AB,2000,0.36
+service_request,,,.ccs.ccs_natural_gas,tCO2,AB,2005,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,AB,2010,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,AB,2015,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,AB,2020,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,AB,2025,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,AB,2030,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,AB,2035,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,AB,2040,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,AB,2045,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,AB,2050,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,BC,2000,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,BC,2005,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,BC,2010,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,BC,2015,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,BC,2020,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,BC,2025,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,BC,2030,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,BC,2035,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,BC,2040,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,BC,2045,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,BC,2050,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,MB,2000,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,MB,2005,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,MB,2010,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,MB,2015,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,MB,2020,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,MB,2025,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,MB,2030,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,MB,2035,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,MB,2040,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,MB,2045,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,MB,2050,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NB,2000,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NB,2005,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NB,2010,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NB,2015,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NB,2020,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NB,2025,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NB,2030,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NB,2035,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NB,2040,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NB,2045,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NB,2050,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NL,2000,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NL,2005,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NL,2010,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NL,2015,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NL,2020,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NL,2025,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NL,2030,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NL,2035,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NL,2040,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NL,2045,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NL,2050,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NS,2000,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NS,2005,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NS,2010,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NS,2015,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NS,2020,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NS,2025,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NS,2030,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NS,2035,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NS,2040,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NS,2045,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,NS,2050,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,ON,2000,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,ON,2005,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,ON,2010,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,ON,2015,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,ON,2020,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,ON,2025,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,ON,2030,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,ON,2035,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,ON,2040,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,ON,2045,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,ON,2050,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,PE,2000,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,PE,2005,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,PE,2010,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,PE,2015,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,PE,2020,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,PE,2025,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,PE,2030,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,PE,2035,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,PE,2040,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,PE,2045,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,PE,2050,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,QC,2000,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,QC,2005,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,QC,2010,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,QC,2015,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,QC,2020,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,QC,2025,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,QC,2030,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,QC,2035,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,QC,2040,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,QC,2045,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,QC,2050,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,SK,2000,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,SK,2005,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,SK,2010,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,SK,2015,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,SK,2020,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,SK,2025,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,SK,2030,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,SK,2035,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,SK,2040,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,SK,2045,0.358405688
+service_request,,,.ccs.ccs_natural_gas,tCO2,SK,2050,0.358405688

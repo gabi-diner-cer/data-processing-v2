@@ -1,0 +1,221 @@
+parameter,context,sub_context,target,unit,region,year,value
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2000,14.24
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2005,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2010,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2015,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2020,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2025,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2030,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2035,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2040,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2045,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,AB,2050,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2000,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2005,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2010,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2015,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2020,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2025,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2030,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2035,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2040,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2045,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,BC,2050,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2000,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2005,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2010,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2015,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2020,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2025,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2030,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2035,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2040,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2045,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,MB,2050,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2000,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2005,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2010,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2015,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2020,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2025,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2030,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2035,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2040,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2045,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NB,2050,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2000,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2005,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2010,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2015,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2020,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2025,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2030,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2035,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2040,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2045,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NL,2050,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2000,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2005,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2010,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2015,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2020,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2025,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2030,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2035,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2040,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2045,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,NS,2050,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2000,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2005,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2010,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2015,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2020,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2025,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2030,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2035,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2040,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2045,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,ON,2050,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2000,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2005,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2010,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2015,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2020,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2025,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2030,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2035,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2040,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2045,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,PE,2050,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2000,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2005,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2010,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2015,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2020,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2025,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2030,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2035,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2040,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2045,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,QC,2050,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2000,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2005,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2010,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2015,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2020,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2025,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2030,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2035,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2040,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2045,14.243256
+service_request,,,CIMS.Generic Fuels.Solid Biomass,GJ,SK,2050,14.243256
+service_request,,,.ccs.ccs_biomass,tCO2,AB,2000,1.31
+service_request,,,.ccs.ccs_biomass,tCO2,AB,2005,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,AB,2010,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,AB,2015,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,AB,2020,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,AB,2025,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,AB,2030,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,AB,2035,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,AB,2040,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,AB,2045,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,AB,2050,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,BC,2000,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,BC,2005,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,BC,2010,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,BC,2015,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,BC,2020,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,BC,2025,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,BC,2030,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,BC,2035,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,BC,2040,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,BC,2045,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,BC,2050,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,MB,2000,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,MB,2005,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,MB,2010,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,MB,2015,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,MB,2020,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,MB,2025,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,MB,2030,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,MB,2035,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,MB,2040,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,MB,2045,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,MB,2050,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NB,2000,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NB,2005,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NB,2010,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NB,2015,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NB,2020,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NB,2025,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NB,2030,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NB,2035,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NB,2040,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NB,2045,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NB,2050,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NL,2000,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NL,2005,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NL,2010,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NL,2015,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NL,2020,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NL,2025,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NL,2030,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NL,2035,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NL,2040,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NL,2045,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NL,2050,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NS,2000,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NS,2005,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NS,2010,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NS,2015,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NS,2020,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NS,2025,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NS,2030,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NS,2035,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NS,2040,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NS,2045,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,NS,2050,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,ON,2000,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,ON,2005,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,ON,2010,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,ON,2015,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,ON,2020,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,ON,2025,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,ON,2030,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,ON,2035,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,ON,2040,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,ON,2045,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,ON,2050,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,PE,2000,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,PE,2005,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,PE,2010,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,PE,2015,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,PE,2020,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,PE,2025,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,PE,2030,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,PE,2035,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,PE,2040,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,PE,2045,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,PE,2050,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,QC,2000,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,QC,2005,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,QC,2010,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,QC,2015,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,QC,2020,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,QC,2025,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,QC,2030,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,QC,2035,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,QC,2040,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,QC,2045,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,QC,2050,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,SK,2000,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,SK,2005,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,SK,2010,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,SK,2015,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,SK,2020,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,SK,2025,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,SK,2030,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,SK,2035,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,SK,2040,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,SK,2045,1.314942142
+service_request,,,.ccs.ccs_biomass,tCO2,SK,2050,1.314942142

@@ -1,0 +1,121 @@
+parameter,context,sub_context,target,unit,region,year,value
+market_share_total,,,,%,AB,2000,0.816
+market_share_total,,,,%,BC,2000,0.0
+market_share_total,,,,%,MB,2000,0.03
+market_share_total,,,,%,NB,2000,0.115
+market_share_total,,,,%,NL,2000,0.115
+market_share_total,,,,%,NS,2000,0.115
+market_share_total,,,,%,ON,2000,0.339
+market_share_total,,,,%,PE,2000,0.115
+market_share_total,,,,%,QC,2000,0.0
+market_share_total,,,,%,SK,2000,0.8
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2000,11.46
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2005,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2010,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2015,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2020,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2025,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2030,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2035,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2040,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2045,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2050,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2000,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2005,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2010,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2015,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2020,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2025,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2030,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2035,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2040,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2045,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2050,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2000,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2005,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2010,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2015,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2020,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2025,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2030,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2035,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2040,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2045,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2050,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2000,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2005,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2010,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2015,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2020,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2025,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2030,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2035,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2040,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2045,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2050,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2000,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2005,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2010,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2015,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2020,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2025,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2030,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2035,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2040,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2045,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2050,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2000,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2005,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2010,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2015,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2020,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2025,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2030,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2035,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2040,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2045,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2050,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2000,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2005,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2010,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2015,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2020,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2025,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2030,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2035,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2040,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2045,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2050,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2000,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2005,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2010,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2015,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2020,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2025,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2030,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2035,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2040,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2045,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2050,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2000,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2005,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2010,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2015,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2020,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2025,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2030,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2035,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2040,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2045,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2050,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2000,12.09744913
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2005,12.09744913
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2010,12.09744913
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2015,12.09744913
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2020,12.09744913
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2025,12.09744913
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2030,12.09744913
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2035,12.09744913
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2040,12.09744913
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2045,12.09744913
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2050,12.09744913

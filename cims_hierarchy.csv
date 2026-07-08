@@ -1,0 +1,723 @@
+﻿code
+.Agriculture
+.Agriculture.Product
+.Agriculture.Product.Enteric Fermentation and Manure Management
+.Agriculture.Product.Soils
+.Agriculture.Service
+.Agriculture.Service.Heat
+.Agriculture.Service.Tractors
+.Biodiesel
+.Biodiesel.Product
+.Biodiesel.Product.Transesterification
+.Biodiesel.Service
+.Biodiesel.Service.Agricultural Input
+.Biodiesel.Service.CCS
+.Biodiesel.Service.Methane Fuel
+.Biodiesel.Service.Steam
+.Chemicals
+.Chemicals.Product
+.Chemicals.Product.Adipic Acid
+.Chemicals.Product.Adipic Acid.Process
+.Chemicals.Product.Ammonia Methanol
+.Chemicals.Product.Ammonia Methanol.Ammonia Synthesis
+.Chemicals.Product.Ammonia Methanol.Combined Ammonia Methanol Synthesis
+.Chemicals.Product.Ammonia Methanol.Methanol Synthesis
+.Chemicals.Product.Chlor Alkali
+.Chemicals.Product.Chlor Alkali.Caustic Sodium
+.Chemicals.Product.Chlor Alkali.Caustic Sodium.Caustic Process
+.Chemicals.Product.Chlor Alkali.Caustic Sodium.Chlor Alkali Evaporation
+.Chemicals.Product.Chlor Alkali.Chlorine Electrolysis
+.Chemicals.Product.Hydrogen Peroxide
+.Chemicals.Product.Hydrogen Peroxide.Process
+.Chemicals.Product.Other Petrochemicals
+.Chemicals.Product.Other Petrochemicals.Petrochemicals
+.Chemicals.Product.Other Petrochemicals.Petrochemicals.All Polymerization
+.Chemicals.Product.Other Petrochemicals.Petrochemicals.BTX Reforming
+.Chemicals.Product.Other Petrochemicals.Petrochemicals.Intermediate Production
+.Chemicals.Product.Other Petrochemicals.Pyrolysis
+.Chemicals.Product.Sodium Chlorate
+.Chemicals.Product.Sodium Chlorate.Process
+.Chemicals.Service
+.Chemicals.Service.CCS
+.Chemicals.Service.HVAC
+.Chemicals.Service.HVAC.Space Cooling
+.Chemicals.Service.HVAC.Space Heating
+.Chemicals.Service.Lighting
+.Chemicals.Service.Machine Drive
+.Chemicals.Service.Machine Drive.Compressed Air
+.Chemicals.Service.Machine Drive.Fans
+.Chemicals.Service.Machine Drive.Materials Handling
+.Chemicals.Service.Machine Drive.Materials Processing
+.Chemicals.Service.Machine Drive.Pumps
+.Chemicals.Service.Methane Blend
+.Chemicals.Service.Steam
+.Coal Mining
+.Coal Mining.Product
+.Coal Mining.Product.Metallurgical Finishing
+.Coal Mining.Product.Metallurgical Finishing.Cleaning
+.Coal Mining.Product.Metallurgical Finishing.Tailings Disposal
+.Coal Mining.Product.Metallurgical Finishing.Washing
+.Coal Mining.Product.Raw Product
+.Coal Mining.Product.Raw Product.Extraction
+.Coal Mining.Product.Raw Product.Mine Ventilation
+.Coal Mining.Product.Raw Product.Transportation
+.Coal Mining.Product.Simplified Extraction
+.Coal Mining.Product.Simplified Production
+.Coal Mining.Product.Size Reduced Product
+.Coal Mining.Product.Size Reduced Product.Primary Crushing
+.Coal Mining.Product.Size Reduced Product.Primary Milling
+.Coal Mining.Product.Size Reduced Product.Secondary Milling
+.Coal Mining.Service
+.Coal Mining.Service.HVAC
+.Coal Mining.Service.HVAC.Space Cooling
+.Coal Mining.Service.HVAC.Space Heating
+.Coal Mining.Service.Lighting
+.Coal Mining.Service.Machine Drive
+.Coal Mining.Service.Machine Drive.Compressed Air
+.Coal Mining.Service.Machine Drive.Fans
+.Coal Mining.Service.Machine Drive.Materials Handling
+.Coal Mining.Service.Machine Drive.Materials Processing
+.Coal Mining.Service.Machine Drive.Pumps
+.Coal Mining.Service.Methane Blend
+.Commercial
+.Commercial.Product
+.Commercial.Product.Building Shell
+.Commercial.Product.Building Shell.Accommodation and Food services (Cold)
+.Commercial.Product.Building Shell.Accommodation and Food services (Marine)
+.Commercial.Product.Building Shell.Arts Entertainment and Recreation (Cold)
+.Commercial.Product.Building Shell.Arts Entertainment and Recreation (Marine)
+.Commercial.Product.Building Shell.Educational (Cold)
+.Commercial.Product.Building Shell.Educational (Marine)
+.Commercial.Product.Building Shell.Healthcare and Social Assistance (Cold)
+.Commercial.Product.Building Shell.Healthcare and Social Assistance (Marine)
+.Commercial.Product.Building Shell.Information and Cultural (Cold)
+.Commercial.Product.Building Shell.Information and Cultural (Marine)
+.Commercial.Product.Building Shell.Offices (Cold)
+.Commercial.Product.Building Shell.Offices (Marine)
+.Commercial.Product.Building Shell.Other Services (Cold)
+.Commercial.Product.Building Shell.Other Services (Marine)
+.Commercial.Product.Building Shell.Retail (Cold)
+.Commercial.Product.Building Shell.Retail (Marine)
+.Commercial.Product.Building Shell.Transportation and Warehousing (Cold)
+.Commercial.Product.Building Shell.Transportation and Warehousing (Marine)
+.Commercial.Product.Building Shell.Wholesale (Cold)
+.Commercial.Product.Building Shell.Wholesale (Marine)
+.Commercial.Service
+.Commercial.Service.Cooking
+.Commercial.Service.Cooling
+.Commercial.Service.Hot Water
+.Commercial.Service.HVAC (Cold)
+.Commercial.Service.HVAC (Marine)
+.Commercial.Service.Lighting
+.Commercial.Service.Machine Drive
+.Commercial.Service.Methane Blend
+.Commercial.Service.Plug Load
+.Commercial.Service.Refrigeration
+.Construction
+.Construction.Product
+.Construction.Product.Transport
+.Electricity
+.Electricity.Product
+.Electricity.Product.Base Load
+.Electricity.Product.Peak Load
+.Electricity.Product.Shoulder Load
+.Electricity.Service
+.Electricity.Service.CCS
+.Electricity.Service.CCS.CCS_Biomass
+.Electricity.Service.CCS.CCS_Coal
+.Electricity.Service.CCS.CCS_Natural Gas
+.Electricity.Service.Storage
+.Electricity.Service.Storage.Battery
+.Electricity.Service.Storage.Seasonal
+.Electricity.Service.Transmission
+.Ethanol
+.Ethanol.Product
+.Ethanol.Product.Cellulosic
+.Ethanol.Product.Corn
+.Ethanol.Service
+.Ethanol.Service.Agricultural Input
+.Ethanol.Service.CCS
+.Ethanol.Service.Methane Fuel
+.Ethanol.Service.Steam
+.Forestry
+.Forestry.Product
+.Forestry.Product.Transport
+.Hydrogen
+.Hydrogen.Product
+.Hydrogen.Product.Process
+.Hydrogen.Service.CCS
+.Hydrogen.Service.Infrastructure
+.Industrial Minerals
+.Industrial Minerals.Product
+.Industrial Minerals.Product.Bricks
+.Industrial Minerals.Product.Bricks.Process
+.Industrial Minerals.Product.Cement
+.Industrial Minerals.Product.Cement.Portland cement
+.Industrial Minerals.Product.Cement.Portland cement.Clinker
+.Industrial Minerals.Product.Cement.Portland cement.Clinker.Dry process rotary kiln
+.Industrial Minerals.Product.Cement.Portland cement.Clinker.Fluidized bed
+.Industrial Minerals.Product.Cement.Portland cement.Dry Ground Cement
+.Industrial Minerals.Product.Cement.Portland cement.Finish Grinding
+.Industrial Minerals.Product.Glass
+.Industrial Minerals.Product.Glass.Blown Pressed
+.Industrial Minerals.Product.Glass.Blown Pressed.Fire Polish
+.Industrial Minerals.Product.Glass.Blown Pressed.Form and Finish
+.Industrial Minerals.Product.Glass.Blown Pressed.Furnaces
+.Industrial Minerals.Product.Glass.Blown Pressed.Preparation
+.Industrial Minerals.Product.Glass.Containers
+.Industrial Minerals.Product.Glass.Containers.Form and Finish
+.Industrial Minerals.Product.Glass.Containers.Furnaces
+.Industrial Minerals.Product.Glass.Containers.Preparation
+.Industrial Minerals.Product.Glass.Fibreglass
+.Industrial Minerals.Product.Glass.Fibreglass.Form and Finish
+.Industrial Minerals.Product.Glass.Fibreglass.Furnaces
+.Industrial Minerals.Product.Glass.Fibreglass.Preparation
+.Industrial Minerals.Product.Glass.Flat
+.Industrial Minerals.Product.Glass.Flat.Form and Finish
+.Industrial Minerals.Product.Glass.Flat.Furnaces
+.Industrial Minerals.Product.Glass.Flat.Preparation
+.Industrial Minerals.Product.Glass.Flat.Temper
+.Industrial Minerals.Product.Lime
+.Industrial Minerals.Product.Lime.Dolomitic
+.Industrial Minerals.Product.Lime.Kilns
+.Industrial Minerals.Service
+.Industrial Minerals.Service.CCS
+.Industrial Minerals.Service.Heat
+.Industrial Minerals.Service.HVAC
+.Industrial Minerals.Service.HVAC.Space Cooling
+.Industrial Minerals.Service.HVAC.Space Heating
+.Industrial Minerals.Service.Lighting
+.Industrial Minerals.Service.Machine Drive
+.Industrial Minerals.Service.Machine Drive.Compressed Air
+.Industrial Minerals.Service.Machine Drive.Fans
+.Industrial Minerals.Service.Machine Drive.Materials Handling
+.Industrial Minerals.Service.Machine Drive.Materials Processing
+.Industrial Minerals.Service.Machine Drive.Pumps
+.Industrial Minerals.Service.Methane Blend
+.Iron and Steel
+.Iron and Steel.Product
+.Iron and Steel.Product.Continuous Cast
+.Iron and Steel.Product.Continuous Cast.Billets
+.Iron and Steel.Product.Continuous Cast.Billets.Bar
+.Iron and Steel.Product.Continuous Cast.Billets.Billet Casting
+.Iron and Steel.Product.Continuous Cast.Billets.Light Structural Shapes
+.Iron and Steel.Product.Continuous Cast.Billets.Rod
+.Iron and Steel.Product.Continuous Cast.Blooms
+.Iron and Steel.Product.Continuous Cast.Blooms.Bloom Casting
+.Iron and Steel.Product.Continuous Cast.Blooms.Heavy Structural Shapes
+.Iron and Steel.Product.Continuous Cast.Blooms.Tubes
+.Iron and Steel.Product.Continuous Cast.Ladle Preheat
+.Iron and Steel.Product.Continuous Cast.Ladle Refining
+.Iron and Steel.Product.Continuous Cast.Slabs
+.Iron and Steel.Product.Continuous Cast.Slabs.Casting
+.Iron and Steel.Product.Continuous Cast.Slabs.Cold Rolled
+.Iron and Steel.Product.Continuous Cast.Slabs.Cold Rolled.Cold Roll
+.Iron and Steel.Product.Continuous Cast.Slabs.Cold Rolled.ElectroClean
+.Iron and Steel.Product.Continuous Cast.Slabs.Cold Rolled.ElectroClean.Anneal Temper
+.Iron and Steel.Product.Continuous Cast.Slabs.Cold Rolled.ElectroClean.Electric Steel
+.Iron and Steel.Product.Continuous Cast.Slabs.Cold Rolled.ElectroClean.Electrocleancomp
+.Iron and Steel.Product.Continuous Cast.Slabs.Cold Rolled.ElectroClean.Tin Plate
+.Iron and Steel.Product.Continuous Cast.Slabs.Cold Rolled.Galvanize
+.Iron and Steel.Product.Continuous Cast.Slabs.Pickled Slabs
+.Iron and Steel.Product.Continuous Cast.Slabs.Skin Pass
+.Iron and Steel.Product.Continuous Cast.Slabs.Slab Finishing
+.Iron and Steel.Product.Continuous Cast.Slabs.Slab Finishing.Finishing Mills
+.Iron and Steel.Product.Continuous Cast.Slabs.Slab Roughing
+.Iron and Steel.Product.Continuous Cast.Slabs.Slab Roughing.Roughing Mills
+.Iron and Steel.Product.Foundry
+.Iron and Steel.Product.Molten Steel
+.Iron and Steel.Product.Molten Steel.Integrated
+.Iron and Steel.Product.Molten Steel.Recycled
+.Iron and Steel.Service
+.Iron and Steel.Service.Agglomeration
+.Iron and Steel.Service.CCS
+.Iron and Steel.Service.HVAC
+.Iron and Steel.Service.HVAC.Space Cooling
+.Iron and Steel.Service.HVAC.Space Heating
+.Iron and Steel.Service.Iron Process Gas
+.Iron and Steel.Service.Iron Process Gas.Reheating
+.Iron and Steel.Service.Iron Process Gas.Steam
+.Iron and Steel.Service.Lighting
+.Iron and Steel.Service.Machine Drive
+.Iron and Steel.Service.Machine Drive.Compressed Air
+.Iron and Steel.Service.Machine Drive.Fans
+.Iron and Steel.Service.Machine Drive.Materials Handling
+.Iron and Steel.Service.Machine Drive.Materials Processing
+.Iron and Steel.Service.Machine Drive.Pumps
+.Iron and Steel.Service.Methane Blend
+.Iron and Steel.Service.Oxygen
+.Iron and Steel.Service.Oxygen.Cryogenics
+.Iron and Steel.Service.Reheating
+.Iron and Steel.Service.Reheating.Reheators
+.Iron and Steel.Service.Steam
+.Light Industrial
+.Light Industrial.Product
+.Light Industrial.Product.Electronics and Other
+.Light Industrial.Product.Food Tobacco and Beverage
+.Light Industrial.Product.Furniture Printing and Machinery
+.Light Industrial.Product.Leather and Textiles
+.Light Industrial.Product.Rubber and Plastics
+.Light Industrial.Product.Transportation Equipment
+.Light Industrial.Product.Wood Products
+.Light Industrial.Service
+.Light Industrial.Service.Heat
+.Light Industrial.Service.Heat.Direct
+.Light Industrial.Service.Heat.Indirect
+.Light Industrial.Service.HVAC
+.Light Industrial.Service.Lighting
+.Light Industrial.Service.Methane Blend
+.Light Industrial.Service.Machine Drive
+.Light Industrial.Service.Machine Drive.Compressed Air
+.Light Industrial.Service.Machine Drive.Fans
+.Light Industrial.Service.Machine Drive.Materials Handling
+.Light Industrial.Service.Machine Drive.Materials Processing
+.Light Industrial.Service.Machine Drive.Pumps
+.Light Industrial.Service.Steam
+.Light Industrial.Service.Water Heating
+.Metal.Smelting
+.Metal.Smelting.Product
+.Metal.Smelting.Product.Aluminum
+.Metal.Smelting.Product.Aluminum.Primary Aluminum
+.Metal.Smelting.Product.Aluminum.Primary Aluminum.Alumina
+.Metal.Smelting.Product.Aluminum.Primary Aluminum.Electrolysis
+.Metal.Smelting.Product.Aluminum.Recycle
+.Metal.Smelting.Product.Copper
+.Metal.Smelting.Product.Copper.Melt Cast
+.Metal.Smelting.Product.Copper.Metallurgy
+.Metal.Smelting.Product.Copper.Metallurgy.Hydro
+.Metal.Smelting.Product.Copper.Metallurgy.Pyro
+.Metal.Smelting.Product.Copper.Metallurgy.Pyro.Refine
+.Metal.Smelting.Product.Copper.Metallurgy.Pyro.Process
+.Metal.Smelting.Product.Copper.Metallurgy.Pyro.Process.Continuous
+.Metal.Smelting.Product.Copper.Metallurgy.Pyro.Process.Conventional
+.Metal.Smelting.Product.Copper.Metallurgy.Pyro.Process.Conventional.Convert
+.Metal.Smelting.Product.Copper.Metallurgy.Pyro.Process.Conventional.Smelt
+.Metal.Smelting.Product.Lead
+.Metal.Smelting.Product.Lead.Melt Cast
+.Metal.Smelting.Product.Lead.Metallurgy
+.Metal.Smelting.Product.Lead.Metallurgy.Hydro
+.Metal.Smelting.Product.Lead.Metallurgy.Pyro
+.Metal.Smelting.Product.Lead.Metallurgy.Pyro.Refine
+.Metal.Smelting.Product.Lead.Metallurgy.Pyro.Process
+.Metal.Smelting.Product.Lead.Metallurgy.Pyro.Process.Continuous
+.Metal.Smelting.Product.Lead.Metallurgy.Pyro.Process.Conventional
+.Metal.Smelting.Product.Lead.Metallurgy.Pyro.Process.Conventional.Roast
+.Metal.Smelting.Product.Lead.Metallurgy.Pyro.Process.Conventional.Smelt
+.Metal.Smelting.Product.Magnesium
+.Metal.Smelting.Product.Magnesium.Melt Cast
+.Metal.Smelting.Product.Magnesium.Metallurgy
+.Metal.Smelting.Product.Magnesium.Metallurgy.Hydro
+.Metal.Smelting.Product.Magnesium.Metallurgy.Pyro
+.Metal.Smelting.Product.Magnesium.Metallurgy.Pyro.Refine
+.Metal.Smelting.Product.Magnesium.Metallurgy.Pyro.Process
+.Metal.Smelting.Product.Magnesium.Metallurgy.Pyro.Process.Conventional
+.Metal.Smelting.Product.Magnesium.Metallurgy.Pyro.Process.Conventional.Roast
+.Metal.Smelting.Product.Magnesium.Metallurgy.Pyro.Process.Conventional.Smelt
+.Metal.Smelting.Product.Nickel
+.Metal.Smelting.Product.Nickel.Melt Cast
+.Metal.Smelting.Product.Nickel.Metallurgy
+.Metal.Smelting.Product.Nickel.Metallurgy.Hydro
+.Metal.Smelting.Product.Nickel.Metallurgy.Pyro
+.Metal.Smelting.Product.Nickel.Metallurgy.Pyro.Refine
+.Metal.Smelting.Product.Nickel.Metallurgy.Pyro.Process
+.Metal.Smelting.Product.Nickel.Metallurgy.Pyro.Process.Continuous
+.Metal.Smelting.Product.Nickel.Metallurgy.Pyro.Process.Conventional
+.Metal.Smelting.Product.Nickel.Metallurgy.Pyro.Process.Conventional.Convert
+.Metal.Smelting.Product.Nickel.Metallurgy.Pyro.Process.Conventional.Smelt
+.Metal.Smelting.Product.Titanium
+.Metal.Smelting.Product.Titanium.Melt Cast
+.Metal.Smelting.Product.Titanium.Metallurgy
+.Metal.Smelting.Product.Titanium.Metallurgy.Hydro
+.Metal.Smelting.Product.Titanium.Metallurgy.Pyro
+.Metal.Smelting.Product.Titanium.Metallurgy.Pyro.Refine
+.Metal.Smelting.Product.Titanium.Metallurgy.Pyro.Process
+.Metal.Smelting.Product.Titanium.Metallurgy.Pyro.Process.Continuous
+.Metal.Smelting.Product.Titanium.Metallurgy.Pyro.Process.Conventional
+.Metal.Smelting.Product.Titanium.Metallurgy.Pyro.Process.Conventional.Roast
+.Metal.Smelting.Product.Zinc
+.Metal.Smelting.Product.Zinc.Melt Cast
+.Metal.Smelting.Product.Zinc.Metallurgy
+.Metal.Smelting.Product.Zinc.Metallurgy.Hydro
+.Metal.Smelting.Product.Zinc.Metallurgy.Pyro
+.Metal.Smelting.Product.Zinc.Metallurgy.Pyro.Refine
+.Metal.Smelting.Product.Zinc.Metallurgy.Pyro.Process
+.Metal.Smelting.Product.Zinc.Metallurgy.Pyro.Process.Continuous
+.Metal.Smelting.Product.Zinc.Metallurgy.Pyro.Process.Conventional
+.Metal.Smelting.Product.Zinc.Metallurgy.Pyro.Process.Conventional.Roast
+.Metal.Smelting.Product.Zinc.Metallurgy.Pyro.Process.Conventional.Smelt
+.Metal.Smelting.Service
+.Metal.Smelting.Service.HVAC
+.Metal.Smelting.Service.HVAC.Space Cooling
+.Metal.Smelting.Service.HVAC.Space Heating
+.Metal.Smelting.Service.Lighting
+.Metal.Smelting.Service.Machine Drive
+.Metal.Smelting.Service.Machine Drive.Compressed Air
+.Metal.Smelting.Service.Machine Drive.Fans
+.Metal.Smelting.Service.Machine Drive.Materials Handling
+.Metal.Smelting.Service.Machine Drive.Materials Processing
+.Metal.Smelting.Service.Machine Drive.Pumps
+.Metal.Smelting.Service.Methane Blend
+.Metal.Smelting.Service.Oxygen
+.Metal.Smelting.Service.Oxygen.Cryogenics
+.Metal.Smelting.Service.Pre-bake Anode
+.Metal.Smelting.Service.Soderberg Anode
+.Metal.Smelting.Service.Steam
+.Mining
+.Mining.Product
+.Mining.Product.Metal
+.Mining.Product.Metal.Open Pit
+.Mining.Product.Metal.Open Pit.Cleaning
+.Mining.Product.Metal.Open Pit.Mineral Separation
+.Mining.Product.Metal.Open Pit.Iron
+.Mining.Product.Metal.Open Pit.Iron.Agglomeration
+.Mining.Product.Metal.Open Pit.Iron.Primary Crushing
+.Mining.Product.Metal.Open Pit.Iron.Raw Product
+.Mining.Product.Metal.Open Pit.Iron.Raw Product.Extraction
+.Mining.Product.Metal.Open Pit.Iron.Raw Product.Transportation
+.Mining.Product.Metal.Open Pit.Iron.Secondary Crushing
+.Mining.Product.Metal.Open Pit.Non Iron
+.Mining.Product.Metal.Open Pit.Non Iron.Primary Crushing
+.Mining.Product.Metal.Open Pit.Non Iron.Primary Milling
+.Mining.Product.Metal.Open Pit.Non Iron.Raw Product
+.Mining.Product.Metal.Open Pit.Non Iron.Raw Product.Extraction
+.Mining.Product.Metal.Open Pit.Non Iron.Raw Product.Transportation
+.Mining.Product.Metal.Open Pit.Non Iron.Secondary Crushing
+.Mining.Product.Metal.Open Pit.Tailing Disposal
+.Mining.Product.Metal.Open Pit.Unassigned Energy
+.Mining.Product.Metal.Underground
+.Mining.Product.Metal.Underground.Cleaning
+.Mining.Product.Metal.Underground.Mineral Separation
+.Mining.Product.Metal.Underground.Processing
+.Mining.Product.Metal.Underground.Processing.Primary Crushing
+.Mining.Product.Metal.Underground.Processing.Primary Milling
+.Mining.Product.Metal.Underground.Processing.Raw Product
+.Mining.Product.Metal.Underground.Processing.Raw Product.Extraction
+.Mining.Product.Metal.Underground.Processing.Raw Product.Transportation
+.Mining.Product.Metal.Underground.Processing.Secondary Crushing
+.Mining.Product.Metal.Underground.Tailing Disposal
+.Mining.Product.Metal.Underground.Unassigned Energy
+.Mining.Product.Potash
+.Mining.Product.Potash.Compaction
+.Mining.Product.Potash.Drying
+.Mining.Product.Potash.Processing
+.Mining.Product.Potash.Processing.Crystalization
+.Mining.Product.Potash.Processing.Flotation
+.Mining.Product.Potash.Processing.Raw Product
+.Mining.Product.Potash.Processing.Raw Product.Conventional Mining
+.Mining.Product.Potash.Processing.Raw Product.Conventional Mining.Crush and Screen
+.Mining.Product.Potash.Processing.Raw Product.Conventional Mining.Dissolution
+.Mining.Product.Potash.Processing.Raw Product.Conventional Mining.Extraction
+.Mining.Product.Potash.Processing.Raw Product.Conventional Mining.Transportation
+.Mining.Product.Potash.Processing.Raw Product.Solution Mining
+.Mining.Product.Potash.Processing.Raw Product.Solution Mining.Extraction
+.Mining.Product.Potash.Processing.Raw Product.Solution Mining.Transportation
+.Mining.Product.Potash.Tailings Disposal
+.Mining.Service
+.Mining.Service.HVAC
+.Mining.Service.HVAC.Space Cooling
+.Mining.Service.HVAC.Space Heating
+.Mining.Service.Lighting
+.Mining.Service.Machine Drive
+.Mining.Service.Machine Drive.Compressed Air
+.Mining.Service.Machine Drive.Fans
+.Mining.Service.Machine Drive.Materials Handling
+.Mining.Service.Machine Drive.Materials Processing
+.Mining.Service.Machine Drive.Pumps
+.Mining.Service.Methane Blend
+.Mining.Service.Steam
+.Natural Gas
+.Natural Gas.Product
+.Natural Gas.Product.Distribution
+.Natural Gas.Product.Supply
+.Natural Gas.Product.Supply.CCS
+.Natural Gas.Product.Supply.Controls
+.Natural Gas.Product.Supply.Direct Drive Large
+.Natural Gas.Product.Supply.Direct Drive Small
+.Natural Gas.Product.Supply.Direct Heat
+.Natural Gas.Product.Supply.Extraction
+.Natural Gas.Product.Supply.Extraction.Coalbed Methane
+.Natural Gas.Product.Supply.Extraction.Compression
+.Natural Gas.Product.Supply.Extraction.Conventional
+.Natural Gas.Product.Supply.Extraction.Drilling
+.Natural Gas.Product.Supply.Extraction.Off road transport
+.Natural Gas.Product.Supply.Extraction.Shale
+.Natural Gas.Product.Supply.Extraction.Tight
+.Natural Gas.Product.Supply.Flaring
+.Natural Gas.Product.Supply.Formation CO2
+.Natural Gas.Product.Supply.Fugitive
+.Natural Gas.Product.Supply.LNG Compression
+.Natural Gas.Product.Supply.Processing
+.Natural Gas.Product.Supply.Processing.Compression
+.Natural Gas.Product.Supply.Pumping
+.Natural Gas.Product.Supply.Testing and Maintenance
+.Natural Gas.Product.Supply.Testing and Maintenance.Blowdowns
+.Natural Gas.Product.Supply.Testing and Maintenance.Liquid Unloading
+.Natural Gas.Product.Supply.Testing and Maintenance.Well Tests
+.Natural Gas.Product.Supply.Venting
+.Natural Gas.Product.Supply.Venting.Diffuse Venting
+.Natural Gas.Product.Supply.Venting.Point Venting
+.Natural Gas.Product.Transmission
+.Natural Gas.Product.Transmission.Compression
+.Natural Gas.Service
+.Natural Gas.Service.OG Diesel Blend
+.Natural Gas.Service.OG Gasoline Blend
+.Natural Gas.Service.OG Methane Blend
+.Natural Gas Market
+.Natural Gas Market.Product
+.Natural Gas Market.Product.Distribution
+.Natural Gas Market.Product.Supply
+.Natural Gas Market.Product.Transmission
+.Petroleum Crude
+.Petroleum Crude.Product
+.Petroleum Crude.Product.Bitumen
+.Petroleum Crude.Product.Bitumen.In-Situ
+.Petroleum Crude.Product.Bitumen.Mining
+.Petroleum Crude.Product.Bitumen.Upgrading
+.Petroleum Crude.Product.Exploration
+.Petroleum Crude.Product.Heavy
+.Petroleum Crude.Product.Light Medium
+.Petroleum Crude.Product.Light Medium.Offshore
+.Petroleum Crude.Product.Light Medium.Onshore
+.Petroleum Crude.Service
+.Petroleum Crude.Service.CCS
+.Petroleum Crude.Service.Hydrogen
+.Petroleum Crude.Service.Industrial Engines
+.Petroleum Crude.Service.Steam
+.Petroleum Crude.Service.Still Gas Steam
+.Petroleum Refining
+.Petroleum Refining.Product
+.Petroleum Refining.Product.Alkylates
+.Petroleum Refining.Product.Alkylates.Alkylation
+.Petroleum Refining.Product.Alkylates.Isoparaffins
+.Petroleum Refining.Product.Alkylates.Isoparaffins.Isomerization
+.Petroleum Refining.Product.Petroleum Fractions
+.Petroleum Refining.Product.Petroleum Fractions.Asphalt
+.Petroleum Refining.Product.Petroleum Fractions.Cracked Gas Oil
+.Petroleum Refining.Product.Petroleum Fractions.Cracked Gas Oil.Coking
+.Petroleum Refining.Product.Petroleum Fractions.Cracked Gas Oil.Hydrocracking
+.Petroleum Refining.Product.Petroleum Fractions.Cracked Gas Oil.Hydrocracking.Cracking
+.Petroleum Refining.Product.Petroleum Fractions.Cracked Gas Oil.Hydrocracking.High
+.Petroleum Refining.Product.Petroleum Fractions.Cracked Gas Oil.Hydrocracking.Low
+.Petroleum Refining.Product.Petroleum Fractions.Cracked Gas Oil.Hydrocracking.Medium
+.Petroleum Refining.Product.Petroleum Fractions.Distillation
+.Petroleum Refining.Product.Petroleum Fractions.Distillation.Atmospheric
+.Petroleum Refining.Product.Petroleum Fractions.Distillation.Vacuum
+.Petroleum Refining.Product.Petroleum Fractions.Hydrotreating
+.Petroleum Refining.Product.Petroleum Fractions.Hydrotreating.Desulphurization
+.Petroleum Refining.Product.Petroleum Fractions.Hydrotreating.Sulphur Recovery
+.Petroleum Refining.Product.Petroleum Fractions.Lubes
+.Petroleum Refining.Product.Reforming
+.Petroleum Refining.Service
+.Petroleum Refining.Service.CCS
+.Petroleum Refining.Service.Direct Heat
+.Petroleum Refining.Service.HVAC
+.Petroleum Refining.Service.HVAC.Space Cooling
+.Petroleum Refining.Service.HVAC.Space Heating
+.Petroleum Refining.Service.Hydrogen
+.Petroleum Refining.Service.Lighting
+.Petroleum Refining.Service.Machine Drive
+.Petroleum Refining.Service.Machine Drive.Compressed Air
+.Petroleum Refining.Service.Machine Drive.Fans
+.Petroleum Refining.Service.Machine Drive.Materials Handling
+.Petroleum Refining.Service.Machine Drive.Materials Processing
+.Petroleum Refining.Service.Machine Drive.Pumps
+.Petroleum Refining.Service.Methane Blend
+.Petroleum Refining.Service.Steam
+.Petroleum Refining.Service.Still Gas
+.Petroleum Refining.Service.Still Gas.Heater
+.Petroleum Refining.Service.Still Gas.Steam
+.Pulp and Paper
+.Pulp and Paper.Product
+.Pulp and Paper.Product.Paper
+.Pulp and Paper.Product.Paper.Coated
+.Pulp and Paper.Product.Paper.Coated.Coated Drying
+.Pulp and Paper.Product.Paper.Coated.Coated Forming Pressing Finishing
+.Pulp and Paper.Product.Paper.Coated.Coated Stock Prep
+.Pulp and Paper.Product.Paper.Linerboard
+.Pulp and Paper.Product.Paper.Linerboard.Linerboard Drying
+.Pulp and Paper.Product.Paper.Linerboard.Linerboard Forming Pressing Finishing
+.Pulp and Paper.Product.Paper.Linerboard.Linerboard Stock Prep
+.Pulp and Paper.Product.Paper.Newsprint
+.Pulp and Paper.Product.Paper.Newsprint.Newsprint Drying
+.Pulp and Paper.Product.Paper.Newsprint.Newsprint Prep Form Press Finish
+.Pulp and Paper.Product.Paper.Tissue
+.Pulp and Paper.Product.Paper.Tissue.Tissue Drying
+.Pulp and Paper.Product.Paper.Tissue.Tissue Forming Pressing Finishing
+.Pulp and Paper.Product.Paper.Tissue.Tissue Stock Prep
+.Pulp and Paper.Product.Paper.Uncoated
+.Pulp and Paper.Product.Paper.Uncoated.Uncoated Drying
+.Pulp and Paper.Product.Paper.Uncoated.Uncoated Forming Pressing Finishing
+.Pulp and Paper.Product.Paper.Uncoated.Uncoated Stock Prep
+.Pulp and Paper.Product.Pulp
+.Pulp and Paper.Product.Pulp.Bleached
+.Pulp and Paper.Product.Pulp.Bleached.Bleaching
+.Pulp and Paper.Product.Pulp.Bleached.Bleaching.Fully
+.Pulp and Paper.Product.Pulp.Bleached.Bleaching.Semi
+.Pulp and Paper.Product.Pulp.Bleached.Washing
+.Pulp and Paper.Product.Pulp.Bleached.Washing.Washer
+.Pulp and Paper.Product.Pulp.Bleached.Washing.Raw
+.Pulp and Paper.Product.Pulp.Bleached.Washing.Raw.Log Preparation
+.Pulp and Paper.Product.Pulp.Bleached.Washing.Raw.Log Preparation.Cut and Chip
+.Pulp and Paper.Product.Pulp.Bleached.Washing.Raw.Log Preparation.Debark
+.Pulp and Paper.Product.Pulp.Bleached.Washing.Raw.Pulping Chemical
+.Pulp and Paper.Product.Pulp.Bleached.Washing.Raw.Pulping Mechanical
+.Pulp and Paper.Product.Pulp.Bleached.Washing.Raw.Pulping Recycled
+.Pulp and Paper.Product.Pulp.Bleached.Washing.Raw.Pulping Semi Chemical
+.Pulp and Paper.Product.Pulp.Drying
+.Pulp and Paper.Service
+.Pulp and Paper.Service.Black Liquor
+.Pulp and Paper.Service.Black Liquor.Concentrated Black Liquor
+.Pulp and Paper.Service.Black Liquor.Concentrated Black Liquor.Lime Kiln
+.Pulp and Paper.Service.Black Liquor.Concentrated Black Liquor.Recovery Furnace
+.Pulp and Paper.Service.Black Liquor.Evaporator
+.Pulp and Paper.Service.HVAC
+.Pulp and Paper.Service.HVAC.Space Cooling
+.Pulp and Paper.Service.HVAC.Space Heating
+.Pulp and Paper.Service.Lighting
+.Pulp and Paper.Service.Machine Drive
+.Pulp and Paper.Service.Machine Drive.Compressed Air
+.Pulp and Paper.Service.Machine Drive.Fans
+.Pulp and Paper.Service.Machine Drive.Materials Handling
+.Pulp and Paper.Service.Machine Drive.Materials Processing
+.Pulp and Paper.Service.Machine Drive.Pumps
+.Pulp and Paper.Service.Methane Blend
+.Pulp and Paper.Service.Steam
+.Residential
+.Residential.Product
+.Residential.Product.Building Type
+.Residential.Product.Building Type.High Density
+.Residential.Product.Building Type.High Density.Cooling
+.Residential.Product.Building Type.High Density.Cooling.Central
+.Residential.Product.Building Type.High Density.Cooling.Room
+.Residential.Product.Building Type.High Density.Vintage
+.Residential.Product.Building Type.High Density.Vintage.<1960 Bldg Code
+.Residential.Product.Building Type.High Density.Vintage.<1960 Bldg Code.Heating (Cold)
+.Residential.Product.Building Type.High Density.Vintage.<1960 Bldg Code.Heating (Marine)
+.Residential.Product.Building Type.High Density.Vintage.>2035 Bldg Code
+.Residential.Product.Building Type.High Density.Vintage.>2035 Bldg Code.Heating (Cold)
+.Residential.Product.Building Type.High Density.Vintage.>2035 Bldg Code.Heating (Marine)
+.Residential.Product.Building Type.High Density.Vintage.1961-1980 Bldg Code
+.Residential.Product.Building Type.High Density.Vintage.1961-1980 Bldg Code.Heating (Cold)
+.Residential.Product.Building Type.High Density.Vintage.1961-1980 Bldg Code.Heating (Marine)
+.Residential.Product.Building Type.High Density.Vintage.1981-2000 Bldg Code
+.Residential.Product.Building Type.High Density.Vintage.1981-2000 Bldg Code.Heating (Cold)
+.Residential.Product.Building Type.High Density.Vintage.1981-2000 Bldg Code.Heating (Marine)
+.Residential.Product.Building Type.High Density.Vintage.2001-2020 Bldg Code
+.Residential.Product.Building Type.High Density.Vintage.2001-2020 Bldg Code.Heating (Cold)
+.Residential.Product.Building Type.High Density.Vintage.2001-2020 Bldg Code.Heating (Marine)
+.Residential.Product.Building Type.High Density.Vintage.2021-2035 Bldg Code
+.Residential.Product.Building Type.High Density.Vintage.2021-2035 Bldg Code.Heating (Cold)
+.Residential.Product.Building Type.High Density.Vintage.2021-2035 Bldg Code.Heating (Marine)
+.Residential.Product.Building Type.LowMed Density
+.Residential.Product.Building Type.LowMed Density.Cooling
+.Residential.Product.Building Type.LowMed Density.Cooling.Central
+.Residential.Product.Building Type.LowMed Density.Cooling.Room
+.Residential.Product.Building Type.LowMed Density.Vintage
+.Residential.Product.Building Type.LowMed Density.Vintage.<1960 Bldg Code
+.Residential.Product.Building Type.LowMed Density.Vintage.<1960 Bldg Code.Heating (Cold)
+.Residential.Product.Building Type.LowMed Density.Vintage.<1960 Bldg Code.Heating (Marine)
+.Residential.Product.Building Type.LowMed Density.Vintage.>2035 Bldg Code
+.Residential.Product.Building Type.LowMed Density.Vintage.>2035 Bldg Code.Heating (Cold)
+.Residential.Product.Building Type.LowMed Density.Vintage.>2035 Bldg Code.Heating (Marine)
+.Residential.Product.Building Type.LowMed Density.Vintage.1961-1980 Bldg Code
+.Residential.Product.Building Type.LowMed Density.Vintage.1961-1980 Bldg Code.Heating (Cold)
+.Residential.Product.Building Type.LowMed Density.Vintage.1961-1980 Bldg Code.Heating (Marine)
+.Residential.Product.Building Type.LowMed Density.Vintage.1981-2000 Bldg Code
+.Residential.Product.Building Type.LowMed Density.Vintage.1981-2000 Bldg Code.Heating (Cold)
+.Residential.Product.Building Type.LowMed Density.Vintage.1981-2000 Bldg Code.Heating (Marine)
+.Residential.Product.Building Type.LowMed Density.Vintage.2001-2020 Bldg Code
+.Residential.Product.Building Type.LowMed Density.Vintage.2001-2020 Bldg Code.Heating (Cold)
+.Residential.Product.Building Type.LowMed Density.Vintage.2001-2020 Bldg Code.Heating (Marine)
+.Residential.Product.Building Type.LowMed Density.Vintage.2021-2035 Bldg Code
+.Residential.Product.Building Type.LowMed Density.Vintage.2021-2035 Bldg Code.Heating (Cold)
+.Residential.Product.Building Type.LowMed Density.Vintage.2021-2035 Bldg Code.Heating (Marine)
+.Residential.Service
+.Residential.Service.Clothes Drying
+.Residential.Service.Clothes Drying.Air dry
+.Residential.Service.Clothes Drying.Machine
+.Residential.Service.Clothes Washing
+.Residential.Service.Dishwashing
+.Residential.Service.Dishwashing.Machine
+.Residential.Service.Dishwashing.Non-machine
+.Residential.Service.Freezers
+.Residential.Service.Lighting
+.Residential.Service.Methane Blend
+.Residential.Service.Minor Appliances
+.Residential.Service.Non-appliance Hot Water
+.Residential.Service.Ranges
+.Residential.Service.Refrigerators
+.Residential.Service.Solar PV
+.Residential.Service.Water Heating
+.Residential.Service.Water Heating.High Density
+.Residential.Service.Water Heating.LowMed Density
+.Transportation Freight
+.Transportation Freight.Product
+.Transportation Freight.Product.Air
+.Transportation Freight.Product.Land
+.Transportation Freight.Product.Land.Heavy
+.Transportation Freight.Product.Land.Heavy.Rail
+.Transportation Freight.Product.Land.Heavy.Trucks
+.Transportation Freight.Product.Land.Light Medium
+.Transportation Freight.Product.Marine
+.Transportation Freight.Product.Off Road
+.Transportation Freight.Service
+.Transportation Freight.Service.Catenary Infrastructure
+.Transportation Freight.Service.EV Infrastructure
+.Transportation Freight.Service.EV Infrastructure.Depot Stations
+.Transportation Freight.Service.EV Infrastructure.Rapid Charging Stations
+.Transportation Freight.Service.FCEV Infrastructure
+.Transportation Passenger
+.Transportation Passenger.Product
+.Transportation Passenger.Product.Intercity Air
+.Transportation Passenger.Product.Intercity Land
+.Transportation Passenger.Product.Urban
+.Transportation Passenger.Service
+.Transportation Passenger.Service.Intercity Bus
+.Transportation Passenger.Service.Intercity Rail
+.Transportation Passenger.Service.Passenger Vehicle Motors
+.Transportation Passenger.Service.Passenger Vehicles
+.Transportation Passenger.Service.Transit
+.Transportation Passenger.Service.Transit.Public Bus
+.Transportation Passenger.Service.Transit.Rapid Transit
+.Waste
+.Waste.Product
+.Waste.Product.Large Sites
+.Waste.Product.Medium Sites
+.Waste.Product.Small Sites
+.Fuel Blends
+.Fuel Blends.Diesel_Industrial
+.Fuel Blends.Diesel_Transportation
+.Fuel Blends.Gasoline_Transportation
+.Fuel Blends.Methane_Agriculture
+.Fuel Blends.Methane_Buildings
+.Primary Energy
+.Primary Energy.Biogas
+.Primary Energy.Black Liquor
+.Primary Energy.Coal
+.Primary Energy.Coke
+.Primary Energy.Diesel
+.Primary Energy.Fuel Oil
+.Primary Energy.Gasoline
+.Primary Energy.Jet Fuel
+.Primary Energy.LPG
+.Primary Energy.Metallurgical Coal
+.Primary Energy.Natural Gas
+.Primary Energy.Natural Gas Feedstock
+.Primary Energy.Petroleum Coke
+.Primary Energy.Propane
+.Primary Energy.Refinery Fuel Gas
+.Primary Energy.Renewable Diesel
+.Primary Energy.Renewable Gasoline
+.Primary Energy.Solid Biomass
+.Primary Energy.Uranium
+.Primary Energy.VOM
+.Primary Energy.Waste Fuel
+.Transmission
+.Transmission.CO2 pipeline and storage
+.Transmission.CO2 pipeline and storage.AB to AB
+.Transmission.CO2 pipeline and storage.AT to USA
+.Transmission.CO2 pipeline and storage.BC to AB
+.Transmission.CO2 pipeline and storage.MB to SK
+.Transmission.CO2 pipeline and storage.ON to USA
+.Transmission.CO2 pipeline and storage.QC to USA
+.Transmission.CO2 pipeline and storage.SK to SK

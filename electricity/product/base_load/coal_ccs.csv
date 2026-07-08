@@ -1,0 +1,221 @@
+parameter,context,sub_context,target,unit,region,year,value
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2000,11.46
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2005,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2010,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2015,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2020,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2025,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2030,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2035,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2040,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2045,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,AB,2050,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2000,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2005,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2010,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2015,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2020,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2025,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2030,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2035,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2040,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2045,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,BC,2050,11.45938541
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2000,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2005,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2010,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2015,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2020,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2025,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2030,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2035,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2040,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2045,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,MB,2050,12.16094891
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2000,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2005,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2010,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2015,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2020,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2025,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2030,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2035,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2040,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2045,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NB,2050,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2000,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2005,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2010,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2015,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2020,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2025,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2030,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2035,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2040,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2045,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NL,2050,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2000,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2005,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2010,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2015,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2020,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2025,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2030,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2035,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2040,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2045,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,NS,2050,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2000,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2005,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2010,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2015,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2020,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2025,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2030,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2035,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2040,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2045,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,ON,2050,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2000,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2005,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2010,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2015,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2020,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2025,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2030,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2035,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2040,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2045,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,PE,2050,11.54697072
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2000,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2005,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2010,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2015,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2020,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2025,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2030,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2035,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2040,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2045,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,QC,2050,11.03451279
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2000,12.09744913
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2005,12.09744913
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2010,12.09744913
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2015,12.09744913
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2020,12.09744913
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2025,12.09744913
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2030,12.09744913
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2035,12.09744913
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2040,12.09744913
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2045,12.09744913
+service_request,,,CIMS.Generic Fuels.Coal,GJ,SK,2050,12.09744913
+service_request,,,.ccs.ccs_coal,tCO2,AB,2000,0.11
+service_request,,,.ccs.ccs_coal,tCO2,AB,2005,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,AB,2010,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,AB,2015,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,AB,2020,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,AB,2025,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,AB,2030,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,AB,2035,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,AB,2040,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,AB,2045,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,AB,2050,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,BC,2000,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,BC,2005,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,BC,2010,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,BC,2015,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,BC,2020,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,BC,2025,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,BC,2030,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,BC,2035,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,BC,2040,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,BC,2045,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,BC,2050,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,MB,2000,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,MB,2005,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,MB,2010,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,MB,2015,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,MB,2020,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,MB,2025,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,MB,2030,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,MB,2035,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,MB,2040,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,MB,2045,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,MB,2050,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NB,2000,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NB,2005,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NB,2010,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NB,2015,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NB,2020,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NB,2025,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NB,2030,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NB,2035,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NB,2040,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NB,2045,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NB,2050,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NL,2000,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NL,2005,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NL,2010,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NL,2015,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NL,2020,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NL,2025,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NL,2030,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NL,2035,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NL,2040,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NL,2045,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NL,2050,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NS,2000,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NS,2005,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NS,2010,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NS,2015,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NS,2020,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NS,2025,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NS,2030,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NS,2035,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NS,2040,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NS,2045,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,NS,2050,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,ON,2000,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,ON,2005,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,ON,2010,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,ON,2015,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,ON,2020,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,ON,2025,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,ON,2030,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,ON,2035,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,ON,2040,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,ON,2045,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,ON,2050,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,PE,2000,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,PE,2005,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,PE,2010,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,PE,2015,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,PE,2020,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,PE,2025,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,PE,2030,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,PE,2035,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,PE,2040,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,PE,2045,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,PE,2050,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,QC,2000,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,QC,2005,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,QC,2010,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,QC,2015,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,QC,2020,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,QC,2025,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,QC,2030,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,QC,2035,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,QC,2040,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,QC,2045,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,QC,2050,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,SK,2000,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,SK,2005,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,SK,2010,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,SK,2015,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,SK,2020,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,SK,2025,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,SK,2030,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,SK,2035,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,SK,2040,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,SK,2045,0.105316314
+service_request,,,.ccs.ccs_coal,tCO2,SK,2050,0.105316314

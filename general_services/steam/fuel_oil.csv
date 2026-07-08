@@ -1,0 +1,8 @@
+parameter,context,sub_context,target,unit,region,year,value
+market_share_total,,,,%,AB,2000,0.01089
+market_share_total,,,,%,AT,2000,0.89
+market_share_total,,,,%,BC,2000,0.08992
+market_share_total,,,,%,MB,2000,0.045
+market_share_total,,,,%,ON,2000,0.121954
+market_share_total,,,,%,QC,2000,0.244
+market_share_total,,,,%,SK,2000,0.0708
